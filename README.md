@@ -36,15 +36,9 @@ A collaborative full-stack project that allows hosts to create quizzes and parti
 
 ---
 
-### 📊 GitHub Activity
-
-<p align="left">
-  <img src="https://vercel.app" height="165" alt="Yugema1 GitHub Stats" />
-  <img src="https://vercel.app" height="165" alt="Top Languages" />
-</p>
-
----
-
 ### 🤝 Let's Connect
 
 I'm interested in collaborating on projects, learning from other developers, and contributing to meaningful software solutions.
+
+- 💼 **LinkedIn:** [Connect on LinkedIn](https://linkedin.com/in/yugema)
+- 📧 **Email:** [mmnlugochukwu@gmail.com](mailto:mmnlugochukwu@gmail.com)
