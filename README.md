@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm a Full-Stack Developer 👋
 
-<!--
-**Yugema1/Yugema1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer with a background in Graphic Design, currently focused on building practical, responsive, and user-friendly web applications.
 
-Here are some ideas to get you started:
+My design background helps me approach development with an eye for usability, visual consistency, and user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+
+- **Frontend:** HTML, CSS, Bootstrap, JavaScript, React
+- **Backend:** PHP, Python, FastAPI
+- **Database:** SQLite
+- **Other:** Git, GitHub, Responsive Web Design, WebSockets
+
+### 🚀 Featured Project
+
+**Live Quiz Competition App**
+
+A collaborative full-stack project that allows hosts to create quizzes and participants to compete in real time.
+
+- Contributed to both frontend and backend development.
+- Worked with React and FastAPI.
+- Participated in implementing real-time functionality using WebSockets.
+
+**Repository:** https://github.com/obijay-main/14-live-quiz-competition
+
+**Live Demo:** https://14-live-quiz-competition.vercel.app
+
+### 🎯 Current Focus
+
+- Improving my full-stack development skills.
+- Building practical web applications.
+- Exploring Artificial Intelligence and AI Engineering.
+
+### 🤝 Let's Connect
+
+I'm interested in collaborating on projects, learning from other developers, and contributing to meaningful software solutions.
