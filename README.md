@@ -8,24 +8,10 @@ My design background helps me approach development with an eye for usability, vi
 
 ### 🛠️ Technical Skills
 
-**Frontend**  
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Bootstrap](https://shields.io)
-![JavaScript](https://shields.io)
-![React](https://shields.io)
+- **Frontend:** `HTML5` • `CSS3` • `Bootstrap` • `JavaScript` • `React`
+- **Backend & Database:** `PHP` • `Python` • `FastAPI` • `SQLite`
+- **Tools & Architecture:** `Git` • `GitHub` • `Responsive Web Design` • `WebSockets`
 
-**Backend & Database**  
-![PHP](https://shields.io)
-![Python](https://shields.io)
-![FastAPI](https://shields.io)
-![SQLite](https://shields.io)
-
-**Tools & Architecture**  
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-![Responsive Design](https://shields.io)
-![WebSockets](https://shields.io)
 
 ---
 
