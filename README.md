@@ -40,5 +40,6 @@ A collaborative full-stack project that allows hosts to create quizzes and parti
 
 I'm interested in collaborating on projects, learning from other developers, and contributing to meaningful software solutions.
 
+- 🌐 **Portfolio:** [yugema1.github.io](https://yugema1.github.io/)
 - 💼 **LinkedIn:** [Connect on LinkedIn](https://linkedin.com/in/yugema)
 - 📧 **Email:** [mmnlugochukwu@gmail.com](mailto:mmnlugochukwu@gmail.com)
